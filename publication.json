@@ -1,9 +1,9 @@
 {
-  "generated_at": 1797355965.0985022,
-  "generated_at_utc": "2026-12-15T17:32:45.098502+00:00",
-  "source_updated_at": 1797355935.6857417,
+  "generated_at": 1797379041.937626,
+  "generated_at_utc": "2026-12-15T23:57:21.937626+00:00",
+  "source_updated_at": 1797379011.7348132,
   "events": 40,
-  "candidates": 0,
+  "candidates": 14,
   "exported_count": 0,
   "minimum_verification": "decode",
   "verification_valid_until": null,
