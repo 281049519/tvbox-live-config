@@ -1,6 +1,51 @@
 [
   {
     "group": "NBA",
-    "channels": []
+    "channels": [
+      {
+        "name": "09:00 NBA 森林狼 VS 雷霆 · 线路H3",
+        "number": "1",
+        "urls": [
+          "https://pullal-ibo.njyg56.com/live/sd-6wXrYAxQK6Hm6k8csY.m3u8?auth_key=1798592019-0-0-c7d718e83d34c7bf9423e9efcc587819"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      },
+      {
+        "name": "09:00 NBA 森林狼 VS 雷霆 · 线路X1",
+        "number": "2",
+        "urls": [
+          "https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931245_gqzm.m3u8?auth_key=1798257099-0-0-4d5649f1bd5e537e4c594c6264e842a0&token=d687982bd997636b&device=4&platform=rrty"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      },
+      {
+        "name": "11:30 NBA 勇士 VS 掘金 · 线路H3",
+        "number": "3",
+        "urls": [
+          "https://pullal-ibo.njyg56.com/live/sd-6wXrYAxQK46HEGJhie.m3u8?auth_key=1798600929-0-0-e16937bfd6c3b7e8b27c8dfe9a32586c"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      },
+      {
+        "name": "11:30 NBA 勇士 VS 掘金 · 线路X1",
+        "number": "4",
+        "urls": [
+          "https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931242_gqzm.m3u8?auth_key=1798258725-0-0-ae2e39ee776b457a860fac8339fd2299&token=688c6c67d234b2a3&device=4&platform=rrty"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      }
+    ]
   }
 ]
