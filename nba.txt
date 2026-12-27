@@ -1,51 +1,6 @@
 [
   {
     "group": "NBA",
-    "channels": [
-      {
-        "name": "09:00 NBA 独行侠 VS 太阳 · 线路H3",
-        "number": "1",
-        "urls": [
-          "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2pZXPXNfFvCe.m3u8?auth_key=1798678510-0-0-78114dd87e26908ec465d4cca593a819"
-        ],
-        "header": {
-          "User-Agent": "Mozilla/5.0",
-          "Referer": "https://play.88player.top/"
-        }
-      },
-      {
-        "name": "09:00 NBA 独行侠 VS 太阳 · 线路X1",
-        "number": "2",
-        "urls": [
-          "https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931886_gqzm.m3u8?auth_key=1798341709-0-0-4063150528b87d43c1bf0680af5fad81&token=92ea8aeb708fff0e&device=4&platform=rrty"
-        ],
-        "header": {
-          "User-Agent": "Mozilla/5.0",
-          "Referer": "https://play.88player.top/"
-        }
-      },
-      {
-        "name": "09:00 NBA 公牛 VS 活塞 · 线路H3",
-        "number": "3",
-        "urls": [
-          "https://pullal-ibo.njyg56.com/live/sd-6wXrYB2pZQo5mDnAjx.m3u8?auth_key=1798678510-0-0-f90a70ce558fc0c7115cc16ccef997b3"
-        ],
-        "header": {
-          "User-Agent": "Mozilla/5.0",
-          "Referer": "https://play.88player.top/"
-        }
-      },
-      {
-        "name": "09:00 NBA 公牛 VS 活塞 · 线路H1",
-        "number": "4",
-        "urls": [
-          "https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931885_gqzm.m3u8?auth_key=1798341971-0-0-b1419e86bec9c4a1bc0e107ac8e04654&token=94909c1e8174f6df&device=4&platform=rrty"
-        ],
-        "header": {
-          "User-Agent": "Mozilla/5.0",
-          "Referer": "https://play.88player.top/"
-        }
-      }
-    ]
+    "channels": []
   }
 ]
