@@ -1,6 +1,29 @@
 [
   {
     "group": "NBA",
-    "channels": []
+    "channels": [
+      {
+        "name": "11:30 NBA 掘金 VS 森林狼 · 线路H3",
+        "number": "1",
+        "urls": [
+          "https://pullal-ibo.njyg56.com/live/sd-6wXrYB3aiTyo8SLs4i.m3u8?auth_key=1798860160-0-0-422deac131a928b0b7fd6cf50c1c00e0"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      },
+      {
+        "name": "11:30 NBA 掘金 VS 森林狼 · 线路H1",
+        "number": "2",
+        "urls": [
+          "https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931903_gqzm.m3u8?auth_key=1798521819-0-0-41f1f133e405cc79bd4688918dc0f888&token=96dee72cc93467c1&device=4&platform=rrty"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      }
+    ]
   }
 ]
