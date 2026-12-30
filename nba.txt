@@ -1,51 +1,6 @@
 [
   {
     "group": "NBA",
-    "channels": [
-      {
-        "name": "11:00 NBA 国王 VS 76人 · 线路X1",
-        "number": "1",
-        "urls": [
-          "https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931911_gqzm.m3u8?auth_key=1798606619-0-0-ba1cf288418d1b17505bbbbf256ce652&token=f92c28c74e2c0ea8&device=4&platform=rrty"
-        ],
-        "header": {
-          "User-Agent": "Mozilla/5.0",
-          "Referer": "https://play.88player.top/"
-        }
-      },
-      {
-        "name": "11:00 NBA 开拓者 VS 篮网 · 线路X1",
-        "number": "2",
-        "urls": [
-          "https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931910_gqzm.m3u8?auth_key=1798605733-0-0-94955c31dc4bcffbdea502f28207aadd&token=3ab1beffacb23fc1&device=4&platform=rrty"
-        ],
-        "header": {
-          "User-Agent": "Mozilla/5.0",
-          "Referer": "https://play.88player.top/"
-        }
-      },
-      {
-        "name": "11:30 NBA 湖人 VS 火箭 · 线路X1",
-        "number": "3",
-        "urls": [
-          "https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931912_gqzm.m3u8?auth_key=1798604848-0-0-70b3eea95ab5e7e6de27e2ba74c15470&token=b0cd06e1d4e1ea19&device=4&platform=rrty"
-        ],
-        "header": {
-          "User-Agent": "Mozilla/5.0",
-          "Referer": "https://play.88player.top/"
-        }
-      },
-      {
-        "name": "11:30 NBA 湖人 VS 火箭 · 线路X1",
-        "number": "4",
-        "urls": [
-          "https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931912_gqzm.m3u8?auth_key=1798604971-0-0-049ec3ec17fa96421ccf7bad15fc08c6&token=808a74cfce3ac79b&device=4&platform=rrty"
-        ],
-        "header": {
-          "User-Agent": "Mozilla/5.0",
-          "Referer": "https://play.88player.top/"
-        }
-      }
-    ]
+    "channels": []
   }
 ]
