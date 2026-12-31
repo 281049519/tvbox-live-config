@@ -1,6 +1,95 @@
 [
   {
     "group": "NBA",
-    "channels": []
+    "channels": [
+      {
+        "name": "11:00 NBA 勇士 VS 火箭 · 线路H3",
+        "number": "1",
+        "urls": [
+          "https://pulltx-new.bldoll.com/live/sd-6wXrYB3aYRXTVJR1R8.m3u8?txSecret=db284e9e6883dbfe6d64829aa29606c2&txTime=6B3B09B7"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      },
+      {
+        "name": "11:00 NBA 勇士 VS 火箭 · 线路H1",
+        "number": "2",
+        "urls": [
+          "https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931918_gqzm.m3u8?auth_key=1798691185-0-0-c46f4bd4ec4743dd584870506f6da627&token=aa10f4f8875cd6d5&device=4&platform=rrty"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      },
+      {
+        "name": "10:00 NBA 爵士 VS 尼克斯 · 线路H3",
+        "number": "3",
+        "urls": [
+          "https://pulltx-new.bldoll.com/live/sd-6wXrYB3aYv6hoY9vQn.m3u8?txSecret=06280e746d28c5bf837476aaf77e5b46&txTime=6B3AFB4C"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      },
+      {
+        "name": "10:00 NBA 爵士 VS 尼克斯 · 线路H1",
+        "number": "4",
+        "urls": [
+          "https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931917_gqzm.m3u8?auth_key=1798691145-0-0-837c0564d0164387330bf1f063ce6c41&token=38925cd8f7992d31&device=4&platform=rrty"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      },
+      {
+        "name": "10:00 NBA 太阳 VS 76人 · 线路H3",
+        "number": "5",
+        "urls": [
+          "https://pulltx-new.bldoll.com/live/sd-6wXrYB3aYxJBg1yqZg.m3u8?txSecret=f6ce902589fc05591c62fc31dfeb23f0&txTime=6B3AFB4C"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      },
+      {
+        "name": "10:00 NBA 太阳 VS 76人 · 线路H1",
+        "number": "6",
+        "urls": [
+          "https://rrty-sound.hunbiad.cn/rrty/hd-zh-2-3931916_gqzm.m3u8?auth_key=1798691086-0-0-8cbcc6ee006b82837946a68630e24d19&token=a13da05c14443846&device=4&platform=rrty"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      },
+      {
+        "name": "11:00 NBA发展联盟 科切拉谷湖人 VS 孟菲斯疾行 · 线路H1",
+        "number": "7",
+        "urls": [
+          "https://rrty-sound.hunbiad.cn/rrty/sd-2-3958051_gqzm.m3u8?auth_key=1798691325-0-0-d3eda92e19c1772c8e79d4940d5df0ed&token=fe6980972d1443fc&device=4&platform=rrty"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      },
+      {
+        "name": "11:00 NBA发展联盟 科切拉谷湖人 VS 孟菲斯疾行 · 线路H1",
+        "number": "8",
+        "urls": [
+          "https://rrty-sound.hunbiad.cn/rrty/sd-2-3958051_gqzm.m3u8?auth_key=1798692926-0-0-71ccd6300324e5f28358fe79d7eb6da9&token=68feef1a321fe0a4&device=4&platform=rrty"
+        ],
+        "header": {
+          "User-Agent": "Mozilla/5.0",
+          "Referer": "https://play.88player.top/"
+        }
+      }
+    ]
   }
 ]
